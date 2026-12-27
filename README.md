@@ -48,3 +48,5 @@ Tested on PostgreSQL 16. `db.sql` created all four tables without errors.
 
 ## Future Development
 Express routes to manage aircraft, work orders and assignments, then input validation and user login.
+## Author
+Beamlak Tesfaye
